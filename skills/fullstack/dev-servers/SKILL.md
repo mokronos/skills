@@ -22,7 +22,13 @@ description: Use whenever starting, reusing, configuring, or troubleshooting a d
 - On the main device, a loopback listener and `http://localhost:<port>` are appropriate.
 - On another machine, bind to an interface reachable from the main device, commonly `0.0.0.0`, using the framework's supported option. Give the user the host's reachable address, never `0.0.0.0` or `::` as a destination.
 - Use an existing private-network route or project preview proxy when available. If direct access is unavailable, use an SSH local forward from the main device to the server. A loopback-only server can stay loopback-only behind that tunnel.
-- Keep the process running using the environment's supported background execution. Capture enough logs to diagnose startup failures.
+- Start the server so that it outlives your session. Many harnesses kill everything a session started when it ends, including children of `nohup` and `setsid` and background tasks of the harness. On Linux with systemd, give the server its own user unit:
+
+  ```bash
+  systemd-run --user --unit=<name> --working-directory="$PWD" --setenv=PATH="$PATH" <command>
+  ```
+
+  Without the PATH it may not find tools installed in the home directory. Read the log with `journalctl --user -u <name>`, stop the server with `systemctl --user stop <name>`, and give the user the stop command. Without systemd, use the environment's background execution and say that the server may end with the session.
 - Read the actual listening port from startup output or socket inspection; a framework may choose a different port when its default is occupied.
 - Ensure browser-facing API, asset, and WebSocket URLs also work from the main device. A page that loads but calls a remote machine's `localhost` is not a working preview.
 
