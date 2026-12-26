@@ -28,7 +28,7 @@ description: Use whenever starting, reusing, configuring, or troubleshooting a d
   systemd-run --user --unit=<name> --working-directory="$PWD" --setenv=PATH="$PATH" <command>
   ```
 
-  Without the PATH it may not find tools installed in the home directory. Read the log with `journalctl --user -u <name>`, stop the server with `systemctl --user stop <name>`, and give the user the stop command. Without systemd, use the environment's background execution and say that the server may end with the session.
+  Without the PATH it may not find tools installed in the home directory. Read the log with `journalctl --user -u <name>`, stop the server with `systemctl --user stop <name>`, and give the user the stop command. Wrap a command with `&&` or pipes in `bash -c '...'`, or only its first part runs in the unit. If `loginctl show-user "$USER" -p Linger` says `no`, the unit ends with the user's last login; tell the user. Where `systemd-run --user` does not work, use the environment's background execution and say that the server may end with the session.
 - Read the actual listening port from startup output or socket inspection; a framework may choose a different port when its default is occupied.
 - Ensure browser-facing API, asset, and WebSocket URLs also work from the main device. A page that loads but calls a remote machine's `localhost` is not a working preview.
 
