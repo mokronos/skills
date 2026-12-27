@@ -23,7 +23,7 @@ npx skills update -g -y
 
 ## Base Agent Instructions
 
-The global instructions for every agent live in [`agents/AGENTS.md`](https://github.com/mokronos/.dotfiles/blob/main/agents/AGENTS.md) in the dotfiles.
+The global instructions for every agent live in [`agents/base.AGENTS.md`](https://github.com/mokronos/.dotfiles/blob/main/agents/base.AGENTS.md) in the dotfiles.
 
 ## External Skills
 
