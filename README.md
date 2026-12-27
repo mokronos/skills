@@ -23,13 +23,7 @@ npx skills update -g -y
 
 ## Base Agent Instructions
 
-From the repository root, link the base agent instructions into OpenCode, Codex, and Claude:
-
-```bash
-ln -sfn "$(pwd)/base.AGENTS.md" ~/.config/opencode/AGENTS.md
-ln -sfn "$(pwd)/base.AGENTS.md" ~/.codex/AGENTS.md
-ln -sfn "$(pwd)/base.AGENTS.md" ~/claude/CLAUDE.md
-```
+The global instructions for every agent live in [`agents/AGENTS.md`](https://github.com/mokronos/.dotfiles/blob/main/agents/AGENTS.md) in the dotfiles.
 
 ## External Skills
 
