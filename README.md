@@ -12,6 +12,8 @@ npx skills add mokronos/skills -s dev-servers -g -y -a opencode -a codex -a clau
 npx skills add mokronos/skills -s effect -g -y -a opencode -a codex -a claude-code
 npx skills add mokronos/skills -s effect-setup -g -y -a opencode -a codex -a claude-code
 npx skills add mokronos/skills -s effect-workflows -g -y -a opencode -a codex -a claude-code
+npx skills add mokronos/skills -s game-fundamentals -g -y -a opencode -a codex -a claude-code
+npx skills add mokronos/skills -s game-sync -g -y -a opencode -a codex -a claude-code
 npx skills add mokronos/skills -s landing-page -g -y -a opencode -a codex -a claude-code
 ```
 
