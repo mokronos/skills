@@ -1,6 +1,7 @@
 ---
 name: landing-page
 description: Use when creating a landing page inspired by T3 Code and Executor and publishing it with GitHub Pages.
+disable-model-invocation: true
 ---
 
 # Landing Page

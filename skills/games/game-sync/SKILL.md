@@ -11,7 +11,7 @@ A game update is done when the new version is on the user's PC. The script sends
 2. Run the script, in the background if your shell has a time limit: a first sync or many new assets can take many minutes.
 
    ```bash
-   "${CLAUDE_SKILL_DIR}/scripts/game-sync.sh" NAME VERSION PATH...
+   "$HOME/.agents/skills/game-sync/scripts/game-sync.sh" NAME VERSION PATH...
    # a build folder:   game-sync.sh coffee-valley 0.4.1 build/coffee-valley
    # a single binary:  game-sync.sh key-game 1.3 build/key-game.x86_64
    ```
@@ -25,7 +25,7 @@ A game update is done when the new version is on the user's PC. The script sends
    - The trailer would now mislead someone about what the game is like (new core gameplay, a new look, large new content), or there is none: cut a new one from this build, then send it:
 
      ```bash
-     "${CLAUDE_SKILL_DIR}/scripts/game-sync.sh" --trailer NAME VERSION trailer.mp4
+     "$HOME/.agents/skills/game-sync/scripts/game-sync.sh" --trailer NAME VERSION trailer.mp4
      ```
 
    - Anything smaller, such as fixes, balancing and polish: keep the trailer. Most releases end here, since filming takes far longer than a build.

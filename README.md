@@ -12,10 +12,17 @@ npx skills add mokronos/skills -s dev-servers -g -y -a opencode -a codex -a clau
 npx skills add mokronos/skills -s effect -g -y -a opencode -a codex -a claude-code
 npx skills add mokronos/skills -s effect-setup -g -y -a opencode -a codex -a claude-code
 npx skills add mokronos/skills -s effect-workflows -g -y -a opencode -a codex -a claude-code
+npx skills add mokronos/skills -s friction-feedback -g -y -a opencode -a codex -a claude-code
 npx skills add mokronos/skills -s game-fundamentals -g -y -a opencode -a codex -a claude-code
 npx skills add mokronos/skills -s game-sync -g -y -a opencode -a codex -a claude-code
 npx skills add mokronos/skills -s landing-page -g -y -a opencode -a codex -a claude-code
+npx skills add mokronos/skills -s logging-best-practices -g -y -a opencode -a codex -a claude-code
+npx skills add mokronos/skills -s quality-code -g -y -a opencode -a codex -a claude-code
 ```
+
+`quality-code` and `logging-best-practices` are condensed rewrites of the skills by
+[RhysSullivan](https://github.com/RhysSullivan/skills) and
+[boristane](https://github.com/boristane/agent-skills).
 
 Update all global skills with:
 
@@ -31,7 +38,6 @@ The global instructions for every agent live in [`agents/base.AGENTS.md`](https:
 
 ```bash
 npx skills add cursor/plugins -s unslop -g -y -a opencode -a codex -a claude-code
-npx skills add RhysSullivan/skills -s quality-code -g -y -a opencode -a codex -a claude-code
 npx skills add mattpocock/skills -s domain-modeling -g -y -a opencode -a codex -a claude-code
 npx skills add mattpocock/skills -s grill-me -g -y -a opencode -a codex -a claude-code
 npx skills add mattpocock/skills -s grilling -g -y -a opencode -a codex -a claude-code
