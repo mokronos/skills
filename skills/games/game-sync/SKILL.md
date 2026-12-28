@@ -1,6 +1,8 @@
 ---
 name: game-sync
 description: Sends a game and its trailer to the user's PC so they can play the newest version and see at a glance what the game is like now. Use whenever you finish an update to a game or build a new version of one, without waiting to be asked, and before you tell the user it is done.
+metadata:
+  internal: true
 ---
 
 # Game Sync

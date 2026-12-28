@@ -14,7 +14,6 @@ npx skills add mokronos/skills -s effect-setup -g -y -a opencode -a codex -a cla
 npx skills add mokronos/skills -s effect-workflows -g -y -a opencode -a codex -a claude-code
 npx skills add mokronos/skills -s friction-feedback -g -y -a opencode -a codex -a claude-code
 npx skills add mokronos/skills -s game-fundamentals -g -y -a opencode -a codex -a claude-code
-npx skills add mokronos/skills -s game-sync -g -y -a opencode -a codex -a claude-code
 npx skills add mokronos/skills -s landing-page -g -y -a opencode -a codex -a claude-code
 npx skills add mokronos/skills -s logging-best-practices -g -y -a opencode -a codex -a claude-code
 npx skills add mokronos/skills -s quality-code -g -y -a opencode -a codex -a claude-code
@@ -29,6 +28,16 @@ Update all global skills with:
 ```bash
 npx skills update -g -y
 ```
+
+### Optional Skills
+
+Skills with `metadata.internal: true` are left out of default installs. Install one with:
+
+```bash
+INSTALL_INTERNAL_SKILLS=1 npx skills add mokronos/skills -s game-sync -g -y -a opencode -a codex -a claude-code
+```
+
+- `game-sync`: sends finished games to another PC. Only needed when playing on a different computer than the one that builds them.
 
 ## Base Agent Instructions
 
