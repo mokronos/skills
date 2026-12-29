@@ -55,6 +55,10 @@ npx skills add mattpocock/skills -s improve-codebase-architecture -g -y -a openc
 npx skills add mattpocock/skills -s retro -g -y -a opencode -a codex -a claude-code
 npx skills add mattpocock/skills -s to-spec -g -y -a opencode -a codex -a claude-code
 npx skills add mattpocock/skills -s to-tickets -g -y -a opencode -a codex -a claude-code
+npx skills add t3dotgg/tstack -s babysit-pr -g -y -a opencode -a codex -a claude-code
+npx skills add t3dotgg/tstack -s file-pr -g -y -a opencode -a codex -a claude-code
+npx skills add t3dotgg/tstack -s full-send -g -y -a opencode -a codex -a claude-code
+npx skills add t3dotgg/tstack -s full-stop -g -y -a opencode -a codex -a claude-code
 npx skills add vercel-labs/skills -s find-skills -g -y -a opencode -a codex -a claude-code
 ```
 
