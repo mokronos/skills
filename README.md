@@ -59,6 +59,7 @@ npx skills add t3dotgg/tstack -s babysit-pr -g -y -a opencode -a codex -a claude
 npx skills add t3dotgg/tstack -s file-pr -g -y -a opencode -a codex -a claude-code
 npx skills add t3dotgg/tstack -s full-send -g -y -a opencode -a codex -a claude-code
 npx skills add t3dotgg/tstack -s full-stop -g -y -a opencode -a codex -a claude-code
+npx skills add t3dotgg/tstack -s leaving-pr-comments -g -y -a opencode -a codex -a claude-code
 npx skills add vercel-labs/skills -s find-skills -g -y -a opencode -a codex -a claude-code
 ```
 
